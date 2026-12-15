@@ -1,8 +1,8 @@
 # Koryx Systems
 
-**Conectamos ideas, construimos sistemas.**
+**Código que respalda tu negocio.**
 
-Somos un equipo de ingenieros de software en México dedicado a diseñar, desarrollar e implementar soluciones digitales a la medida. Combinamos ingeniería sólida con un enfoque práctico para convertir retos operativos en sistemas confiables, escalables y seguros.
+Calidad de ingeniería en cada línea de código. Creamos software a medida, plataformas SaaS y sistemas empresariales.
 
 ---
 
